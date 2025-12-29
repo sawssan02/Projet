@@ -1,0 +1,77 @@
+╔══════════════════════════════════════════════════════════════╗
+║     GUIDE RAPIDE D'INSTALLATION - OPEN ACADEMY MODULE       ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 MÉTHODE SIMPLE (3 ÉTAPES)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ÉTAPE 1: Copier le module
+─────────────────────────
+Copiez ce dossier "Open-Academy-Module" vers le répertoire addons d'Odoo
+et renommez-le en "openacademy"
+
+Exemple:
+  C:\odoo\addons\openacademy\
+  OU
+  C:\Program Files\Odoo\addons\openacademy\
+
+ÉTAPE 2: Redémarrer Odoo
+────────────────────────
+- Arrêtez le serveur Odoo (Ctrl+C dans le terminal)
+- Redémarrez-le:
+  cd C:\odoo
+  python odoo-bin -c odoo.conf
+
+ÉTAPE 3: Installer dans Odoo
+─────────────────────────────
+1. Connectez-vous à Odoo (http://localhost:8069)
+2. Allez dans: Applications (ou Apps)
+3. Cliquez sur: "Mettre à jour la liste des applications"
+4. Recherchez: "Open Academy"
+5. Cliquez sur: "Installer"
+
+✅ C'EST TOUT! Le module sera disponible dans le menu "Open Academy"
+
+
+🚀 MÉTHODE AUTOMATIQUE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Exécutez le script PowerShell:
+  .\install_module.ps1
+
+Le script va:
+  ✓ Trouver automatiquement Odoo
+  ✓ Copier le module au bon endroit
+  ✓ Vous guider pour la suite
+
+
+❓ OÙ EST MON RÉPERTOIRE ODOO?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Emplacements courants:
+  • C:\odoo\addons\
+  • C:\Program Files\Odoo\addons\
+  • C:\Program Files (x86)\Odoo\addons\
+  • C:\Users\VotreNom\odoo\addons\
+
+Si vous ne savez pas où est Odoo:
+  1. Regardez où vous avez lancé "python odoo-bin"
+  2. Cherchez le dossier "addons" à côté
+  3. Ou utilisez le script install_module.ps1 qui le trouve automatiquement
+
+
+⚠️ IMPORTANT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Le nom du dossier DOIT être "openacademy" (tout en minuscules)
+• Le module doit être dans un sous-dossier de "addons"
+• Redémarrez toujours Odoo après avoir copié un module
+• Mettez à jour la liste des applications dans Odoo
+
+
+📞 BESOIN D'AIDE?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Consultez le fichier: GUIDE_INSTALLATION.md
+pour plus de détails et résolution de problèmes
+
